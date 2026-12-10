@@ -1,7 +1,7 @@
 # Informe técnico de evidencias
 **Proyecto:** Persistencia Políglota con Agentes de IA, Bases de Datos II
 **Institución:** Politécnico Colombiano Jaime Isaza Cadavid
-**Integrantes:** _(completar)_
+**Integrantes:** Mercy Yurley Machado Córdoba y Juan Manuel Sierra Marín
 **Repositorio:** https://github.com/Manuel6112/proyecto-poliglota-bd2
 **Video demostrativo:** _(completar con el enlace)_
 
