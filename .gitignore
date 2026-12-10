@@ -1,0 +1,25 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Credenciales
+.env
+
+# Archivos temporales / generados por la aplicación
+salidas/
+*.log
+*.tmp
+tmp/
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+python-dotenv>=1.0
+sqlglot>=25.0
+google-genai>=1.0
+Faker>=25.0
+psycopg2-binary>=2.9.9
+PyMySQL>=1.1
+cryptography>=42.0
+pymongo>=4.7
+# Opcional: en Python >= 3.14 no hay wheels y exige Visual Studio para compilar.
+# Si no está instalado, el agente Cassandra carga los datos con cqlsh vía `docker exec`.
+cassandra-driver>=3.29; python_version < "3.14"
+neo4j>=5.20
