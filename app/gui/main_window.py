@@ -46,7 +46,7 @@ class MainWindow(tk.Tk):
         bar = ttk.Frame(self, padding=8)
         bar.pack(fill="x")
         ttk.Button(bar, text="📂 Cargar script .sql", command=self.load_file).pack(side="left")
-        self.file_label = ttk.Label(bar, text="Ningún archivo cargado", width=38)
+        self.file_label = ttk.Label(bar, text="Ningún archivo cargado", width=26)
         self.file_label.pack(side="left", padx=8)
 
         ttk.Label(bar, text=f"Registros por tabla ({MIN_ROWS}-{MAX_ROWS}):").pack(side="left")
