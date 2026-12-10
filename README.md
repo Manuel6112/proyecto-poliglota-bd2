@@ -63,8 +63,8 @@ ventana consume con `after()`. Así la interfaz no se congela mientras trabajan 
 
 ```powershell
 # 1. Clonar el repositorio
-git clone <URL-del-repositorio>
-cd proyecto_poliglota
+git clone https://github.com/Manuel6112/proyecto-poliglota-bd2.git
+cd proyecto-poliglota-bd2
 
 # 2. Crear y activar el entorno virtual
 python -m venv venv

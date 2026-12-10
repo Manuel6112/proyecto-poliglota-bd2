@@ -1,7 +1,7 @@
 # Informe técnico de evidencias
 **Proyecto:** Persistencia Políglota con Agentes de IA, Bases de Datos II
 **Integrantes:** _(completar)_
-**Repositorio:** _(URL)_
+**Repositorio:** https://github.com/Manuel6112/proyecto-poliglota-bd2
 **Video demostrativo:** _(URL, 3 a 5 minutos)_
 
 > Instrucciones: reemplaza cada `![...](capturas/...)` con tu captura real (guárdalas en `docs/capturas/`).
